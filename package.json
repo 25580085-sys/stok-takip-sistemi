@@ -1,0 +1,8 @@
+{
+  "name": "stok-takip",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js Express MongoDB stok takip sistemi",
+  "scripts": {"start": "node server.js", "check": "node --check server.js && node --check public/app.js"},
+  "dependencies": {"express": "^4.21.2", "mongodb": "^6.12.0", "dotenv": "^16.4.7"}
+}
