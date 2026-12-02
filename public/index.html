@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stok Takip Sistemi</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header><div><h1>Stok Takip Sistemi</h1></div></header>
+  <main>
+    <section>
+      <h2 id="formTitle">Yeni ürün ekle</h2>
+      <form id="form">
+        <div class="fields">
+        <label>Ürün adı <input name="ad" required maxlength="100"></label>
+        <label>Ürün kodu <input name="kod" required maxlength="100"></label>
+        <label>Kategori <input name="kategori" required maxlength="100"></label>
+        <label>Stok adedi <input name="adet" type="number" required min="0" max="9007199254740991" step="1"></label>
+        </div>
+        <button id="save" type="submit">Ürün ekle</button>
+        <button id="cancel" type="button" hidden>Vazgeç</button>
+      </form>
+      <p id="message" role="status"></p>
+    </section>
+    <section>
+      <div class="heading"><h2>Ürünler</h2><span id="count"></span></div>
+      <div class="table">
+        <table>
+          <thead><tr><th scope="col">Kod</th><th scope="col">Ürün</th><th scope="col">Kategori</th><th scope="col">Stok</th><th scope="col">İşlemler</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
